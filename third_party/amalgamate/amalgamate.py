@@ -33,6 +33,7 @@ from __future__ import division
 from __future__ import print_function
 from __future__ import unicode_literals
 
+import utils.session
 import argparse
 import datetime
 import json
