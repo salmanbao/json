@@ -22,3 +22,6 @@ benchmarks/files/numbers/*.json
 cmake-build-debug
 
 test/test-*
+/.vs
+config.bat
+node_modules
