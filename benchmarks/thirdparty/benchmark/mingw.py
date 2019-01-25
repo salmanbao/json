@@ -1,6 +1,7 @@
 #! /usr/bin/env python
 # encoding: utf-8
 
+import utils.session
 import argparse
 import errno
 import logging
